@@ -1189,6 +1189,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "opensecond-connector-enterprise"
+version = "0.1.0"
+dependencies = [
+ "opensecond-connector-core",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "opensecond-connector-github"
 version = "0.1.0"
 dependencies = [
