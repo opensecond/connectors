@@ -1,0 +1,17 @@
+[package]
+name = "opensecond-connector-enterprise"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Enterprise SaaS and document-source manifests and canonical SignalEvent normalizers (Confluence, Notion, GitLab, Feishu/Lark, DingTalk, SharePoint, WebDAV, RSS/Atom, S3 Bucket) built on opensecond-connector-core."
+
+[dependencies]
+opensecond-connector-core = { path = "../opensecond-connector-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true
